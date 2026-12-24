@@ -1,4 +1,4 @@
-# Customer Churn Prediction Project
+# Bank Customer Churn Prediction
 
 ## Project Overview
 This project aims to predict customer churn for a U.S. bank dataset. Churn prediction is crucial for businesses as it helps in identifying customers who are likely to leave and so implement retention strategies. Using historical customer data, we can analyse to gain insights, and develop machine learning models to predict churn.
